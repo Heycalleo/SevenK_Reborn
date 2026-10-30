@@ -1,7 +1,6 @@
 /* Class Seven K - interaksi halaman.
    Ikon memakai glyph SVG (Phosphor), bukan emoji.
-   Efek gulir memakai IntersectionObserver + scroll-driven CSS,
-   tanpa window.addEventListener('scroll'). */
+   Reveal memakai IntersectionObserver dengan pemulihan elemen yang terlewati. */
 
 const ICONS = {
   moon: '<svg viewBox="0 0 256 256" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M233.54,142.23a8,8,0,0,0-8-2,88.08,88.08,0,0,1-109.8-109.8,8,8,0,0,0-10-10,96.15,96.15,0,1,0,127.8,127.8A8,8,0,0,0,233.54,142.23Z"/></svg>',
@@ -16,32 +15,100 @@ const menuToggle = document.getElementById('menuToggle');
 const siteNav = document.getElementById('siteNav');
 const detailButtons = document.querySelectorAll('.detail-toggle');
 
+const revealAnimations = new Map();
+const pendingRevealElements = new Set();
 let revealObserver;
+let revealPreference;
+let revealScrollScheduled = false;
+let revealScrollInstalled = false;
 
-function setupScrollReveal(scope = document) {
-  const items = scope.querySelectorAll('.section h3, .section-intro, .highlight-card, .structure-card, .schedule-card, .gallery-card, .site-footer .container');
-
-  if (!('IntersectionObserver' in window)) {
-    items.forEach((item) => item.classList.add('is-visible'));
-    return;
-  }
-
-  if (!revealObserver) {
+function installReferenceReveals(root = document) {
+  revealPreference ??= window.matchMedia('(prefers-reduced-motion: reduce)');
+  const elements = [...root.querySelectorAll('[data-reveal]')];
+  const finish = (element) => {
+    element.dataset.revealPlayed = 'true';
+    revealAnimations.get(element)?.cancel();
+    revealAnimations.delete(element);
+    pendingRevealElements.delete(element);
+  };
+  const stop = () => {
+    revealObserver?.disconnect();
+    elements.forEach(finish);
+  };
+  if (!revealObserver && 'IntersectionObserver' in window) {
     revealObserver = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (!entry.isIntersecting) return;
-        entry.target.classList.add('is-visible');
-        revealObserver.unobserve(entry.target);
+        const element = entry.target;
+        revealObserver.unobserve(element);
+        element.dataset.revealPlayed = 'true';
+        if (revealPreference.matches || document.visibilityState === 'hidden' || entry.boundingClientRect.bottom <= 0) {
+          finish(element);
+          return;
+        }
+        revealAnimations.get(element)?.play();
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -28px' });
+    }, { threshold: 0, rootMargin: '0px 0px 96px 0px' });
+    revealPreference.addEventListener('change', () => {
+      if (revealPreference.matches) {
+        revealObserver?.disconnect();
+        revealAnimations.forEach((animation, element) => {
+          element.dataset.revealPlayed = 'true';
+          animation.cancel();
+        });
+        revealAnimations.clear();
+      pendingRevealElements.clear();
+      }
+    });
   }
+  if (!revealScrollInstalled) {
+    const settleSkipped = () => {
+      if (revealScrollScheduled) return;
+      revealScrollScheduled = true;
+      requestAnimationFrame(() => {
+        revealScrollScheduled = false;
+        for (const element of [...pendingRevealElements]) {
+          const rect = element.getBoundingClientRect();
+          if (rect.bottom <= 0) {
+            revealObserver?.unobserve(element);
+            finish(element);
+          } else if (rect.top < innerHeight) {
+            revealObserver?.unobserve(element);
+            element.dataset.revealPlayed = 'true';
+            revealAnimations.get(element)?.play();
+          }
+        }
+      });
+    };
+    window.addEventListener('scroll', settleSkipped, { passive: true });
+    window.addEventListener('resize', settleSkipped, { passive: true });
+    revealScrollInstalled = true;
+  }
+  for (const element of elements) {
+    if (element.dataset.revealPlayed === 'true') continue;
+    const rect = element.getBoundingClientRect();
+    if (revealPreference.matches || !revealObserver || !element.animate || rect.top < innerHeight || document.visibilityState === 'hidden') {
+      finish(element);
+      continue;
+    }
+    const from = element.dataset.reveal === 'media' ? 'scale(1.025)' : element.dataset.reveal === 'slide' ? 'translateX(-16px)' : 'translateY(10px)';
+    const animation = element.animate([{ opacity: 0, transform: from }, { opacity: 1, transform: 'none' }], {
+      duration: element.dataset.reveal === 'rise' ? 500 : 550,
+      delay: Math.min(Number(element.dataset.revealIndex || 0), 3) * 60,
+      easing: 'cubic-bezier(0.23, 1, 0.32, 1)',
+      fill: 'backwards'
+    });
+    animation.pause();
+    animation.onfinish = () => finish(element);
+    revealAnimations.set(element, animation);
+    pendingRevealElements.add(element);
+    revealObserver.observe(element);
+  }
+  return stop;
+}
 
-  items.forEach((item, index) => {
-    if (item.classList.contains('js-reveal')) return;
-    item.classList.add('js-reveal');
-    item.style.setProperty('--reveal-delay', `${Math.min(index % 6, 5) * 70}ms`);
-    revealObserver.observe(item);
-  });
+function setupScrollReveal(scope = document) {
+  installReferenceReveals(scope);
 }
 
 function setupScrollEffects() {
@@ -158,6 +225,10 @@ function renderGallery() {
     openButton.appendChild(img);
     openButton.addEventListener('click', () => openLightbox(fullSrc, img.alt, src.split('/').pop(), openButton));
 
+    const caption = document.createElement('p');
+    caption.className = 'gallery-caption';
+    caption.textContent = item.alt || `Foto kelas 7K: ${src.split('/').pop()}`;
+
     const actions = document.createElement('div');
     actions.className = 'gallery-actions';
 
@@ -169,6 +240,7 @@ function renderGallery() {
     actions.appendChild(download);
 
     card.appendChild(openButton);
+    card.appendChild(caption);
     card.appendChild(actions);
     grid.appendChild(card);
   });
@@ -181,7 +253,6 @@ function renderGallery() {
       : 'Tampilkan lebih banyak';
   }
 
-  setupScrollReveal(grid);
 }
 
 function setupGalleryFilters() {
@@ -228,7 +299,7 @@ async function loadGallery() {
   try {
     // Data galeri boleh memakai cache browser; tidak perlu diunduh ulang pada
     // setiap kunjungan halaman.
-    const res = await fetch('data/gallery.json?v=20261002-olahraga');
+    const res = await fetch('data/gallery.json?v=20261030-sumpah-pemuda');
     if (res.ok) {
       const data = await res.json();
       if (Array.isArray(data)) items = data;
@@ -261,28 +332,11 @@ async function loadGallery() {
 }
 
 function setupGalleryLoading() {
-  const gallery = document.getElementById('gallery');
-  if (!gallery || galleryLoaded) return;
-
-  const load = () => {
-    if (galleryLoaded) return;
-    galleryLoaded = true;
-    loadGallery();
-  };
-
-  if (!('IntersectionObserver' in window)) {
-    load();
-    return;
-  }
-
-  // Galeri dimuat ketika sudah mendekati layar, bukan saat beranda dibuka.
-  const galleryObserver = new IntersectionObserver((entries, observer) => {
-    if (!entries.some((entry) => entry.isIntersecting)) return;
-    observer.disconnect();
-    load();
-  }, { rootMargin: '200px 0px' });
-
-  galleryObserver.observe(gallery);
+  if (galleryLoaded || !document.getElementById('galleryGrid')) return;
+  // Muat data saat halaman siap agar tangkapan penuh dan navigasi langsung ke
+  // galeri tetap berisi foto, tanpa bergantung pada IntersectionObserver.
+  galleryLoaded = true;
+  loadGallery();
 }
 
 function getFocusableElements(container) {

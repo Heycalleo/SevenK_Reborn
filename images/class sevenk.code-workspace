@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../../batik"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "class sevenk"
+	}
+}

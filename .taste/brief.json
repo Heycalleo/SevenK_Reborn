@@ -1,0 +1,42 @@
+{
+  "originalRequest": "coba desain ulang web nya agar tida keliatan ai slop tapi nti kalo ga cocok ya gwe suru  lu balikin",
+  "subject": "Website kelas 7K SMP Negeri 3 Luwuk",
+  "pageType": "Website kelas multi-halaman yang sudah ada",
+  "scope": "Redesign visual dan isi website yang ada dengan mempertahankan halaman dan fungsi utama. Fokus pada tampilan dan copy yang terasa lebih personal, sederhana, dan sesuai kelas nyata.",
+  "primaryGoal": "Membuat website terasa dibuat oleh anggota kelas, bukan template generik, sambil tetap memudahkan pengunjung menemukan informasi kelas.",
+  "audience": "Siswa kelas 7K, guru, keluarga, dan pengunjung yang ingin melihat informasi kelas.",
+  "offer": "Informasi praktis kelas 7K seperti jadwal pelajaran, piket, struktur, foto kegiatan, kontak, dan media sosial dalam satu website.",
+  "primaryAction": "Melihat informasi kelas yang dibutuhkan, terutama jadwal, piket, struktur kelas, dan galeri.",
+  "creativeControl": "Gunakan penilaian desain sendiri untuk membuat versi yang lebih khas dan tidak generik. Pertahankan fungsi serta identitas kelas, dan buat perubahan cukup terarah agar mudah dibandingkan atau dipulihkan.",
+  "requiredContent": [
+    "Beranda dengan identitas kelas 7K, pengantar singkat yang spesifik, foto kelas, dan tautan ke informasi utama.",
+    "Tentang kelas dengan jumlah siswa dan penjelasan ringkas mengenai isi website.",
+    "Struktur kelas dengan wali kelas dan daftar pengurus yang sudah tercantum.",
+    "Jadwal pelajaran mingguan yang sudah ada.",
+    "Jadwal piket harian yang sudah ada.",
+    "Galeri foto kegiatan kelas yang sudah ada.",
+    "Buku tamu untuk pesan pengunjung.",
+    "Halaman media sosial kelas dengan tautan akun yang sudah tercantum.",
+    "Informasi sekolah dan kontak yang saat ini tersedia."
+  ],
+  "constraints": [
+    "Pertahankan informasi faktual, nama, jadwal, foto, tautan, dan fungsi yang sudah ada; jangan mengarang kegiatan atau klaim baru.",
+    "Pertahankan palet dan identitas visual yang sudah dipakai kecuali penyederhanaan diperlukan untuk mengurangi kesan ramai.",
+    "Perubahan harus mudah ditinjau dan dapat diminta untuk dikembalikan oleh pengguna.",
+    "Ruang lingkup adalah redesign website yang sudah ada, jadi jangan menambah bagian baru hanya demi jumlah."
+  ],
+  "brandInputs": [
+    "Stylesheet saat ini memakai warna hijau, krem, dan kuning, sesuai komentar palet yang diambil dari logo, sumber: styles.css.",
+    "Tipografi saat ini menggunakan Bricolage Grotesque untuk judul dan DM Sans untuk teks, sumber: styles.css dan pemuatan font di halaman.",
+    "Logo kelas, foto kelas, dan foto galeri sudah tersedia di folder proyek, sumber: index.html dan aset lokal.",
+    "Gaya saat ini memakai kartu, sudut membulat, bayangan, navigasi pil, dan beberapa elemen interaktif seperti mode gelap."
+  ],
+  "assumptions": [
+    "Permintaan merujuk pada website kelas 7K yang sedang ada di workspace dan bukan proyek website baru.",
+    "Perubahan sebelumnya untuk meringkas teks dan menipiskan bayangan merupakan bagian dari kondisi proyek saat ini, bukan persetujuan untuk mempertahankannya tanpa evaluasi.",
+    "Desain yang terasa lebih autentik sebaiknya memakai bahasa sehari-hari dan detail kelas yang sudah terverifikasi, serta menghindari slogan puitis berulang.",
+    "Palet warna hijau, krem, dan kuning dipertahankan karena sudah menjadi identitas visual proyek."
+  ],
+  "unresolved": [],
+  "explicitAnswers": []
+}

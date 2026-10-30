@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "verdict": "repair",
+  "summary": "Galeri masih kosong pada tangkapan terbaru di desktop dan ponsel, meski pemuatan kini dimulai saat halaman siap. Foto galeri tidak muncul seperti pada referensi. Audit interaktif tidak mencatat pelanggaran. Tangkapan diam tidak membuktikan jalannya animasi.",
+  "findings": [
+    {
+      "id": "gallery_still_empty",
+      "severity": "blocking",
+      "area": "Galeri, desktop dan ponsel",
+      "evidenceType": "visual_inspection",
+      "confidence": "high",
+      "evidence": "Tangkapan terbaru hanya menampilkan judul dan filter galeri, disusul ruang kosong panjang. Tidak tampak foto atau caption seperti pada referensi galeri.",
+      "repair": "Periksa hasil permintaan data dan rendering elemen foto, lalu pastikan gambar tampil di kedua viewport dan ruang kosong panjang hilang."
+    },
+    {
+      "id": "planned_motion_not_verified",
+      "severity": "major",
+      "area": "Hero dan bagian setelah hero",
+      "evidenceType": "visual_inspection",
+      "confidence": "unknown",
+      "evidence": "Blueprint menetapkan animasi masuk hero dan reveal galeri serta jadwal. Tangkapan diam tidak menunjukkan apakah animasi berjalan atau apakah konten tetap terlihat setelah gulir cepat.",
+      "repair": "Verifikasi animasi hero, reveal setelah gulir, dan reduced motion di browser; pastikan reveal hanya berjalan sekali dan konten tetap terlihat setelah gulir cepat serta pemuatan ulang di posisi tengah."
+    }
+  ]
+}

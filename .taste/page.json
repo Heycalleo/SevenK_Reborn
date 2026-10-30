@@ -1,0 +1,563 @@
+{
+  "version": 1,
+  "page": {
+    "title": "Kelas 7K SMP Negeri 3 Luwuk",
+    "route": "/",
+    "description": "Foto, jadwal, piket, galeri, dan informasi kelas 7K."
+  },
+  "architecture": {
+    "contract": "Halaman ini membantu siswa, guru, keluarga, dan pengunjung menemukan informasi kelas 7K. Tujuan utamanya adalah membuka informasi kelas yang dibutuhkan.",
+    "mode": "explore_experience",
+    "novelty": "medium",
+    "grid": "Konten terpusat dengan lebar maksimum 1120px, margin responsif, dan jarak antarseksi lega.",
+    "signatureRule": "Hero memakai wordmark kelas berukuran sangat besar dan terpusat pada bidang kosong, mengikuti rasio komposisi obvia-01-hero.",
+    "rhythm": "Mulai dengan identitas visual yang lapang, lanjutkan ke informasi praktis dan foto, lalu akhiri dengan akses sosial dan informasi sekolah."
+  },
+  "navigation": [
+    {
+      "label": "Beranda",
+      "target": "/"
+    },
+    {
+      "label": "Tentang",
+      "target": "#tentang"
+    },
+    {
+      "label": "Struktur",
+      "target": "structure.html"
+    },
+    {
+      "label": "Jadwal",
+      "target": "schedule.html"
+    },
+    {
+      "label": "Piket",
+      "target": "Piket.html"
+    },
+    {
+      "label": "Galeri",
+      "target": "#galeri"
+    },
+    {
+      "label": "Buku Tamu",
+      "target": "#buku-tamu"
+    },
+    {
+      "label": "Media Sosial",
+      "target": "sosmed.html"
+    }
+  ],
+  "navigationDesign": {
+    "layoutCase": "reference-navigation",
+    "layout": "Header gelap setinggi sekitar 4% dari gambar desktop, logo di kiri dan tautan horizontal di kanan. Pada ponsel, logo tetap di kiri dan tombol menu dua garis di kanan; tautan muncul saat tombol diaktifkan.",
+    "behavior": [
+      "Tautan menuju halaman atau bagian terkait.",
+      "Tombol menu membuka dan menutup navigasi dengan keyboard dan sentuhan."
+    ],
+    "transformation": {
+      "compact": "Logo dan tombol menu tetap terlihat; navigasi dibuka melalui tombol.",
+      "medium": "Logo di kiri dan tautan utama diringkas dalam satu baris.",
+      "expanded": "Logo di kiri, tautan horizontal di kanan seperti referensi."
+    }
+  },
+  "sections": [
+    {
+      "id": "hero_kelas",
+      "layoutFamily": "hero",
+      "layoutCases": [
+        "obvia-01-hero"
+      ],
+      "referenceDirectionId": "obvia-01-hero",
+      "purpose": "Mengenalkan kelas dan mengarahkan pengunjung ke informasi utama.",
+      "userQuestion": "Ini situs kelas apa?",
+      "stage": "orient",
+      "dependencies": [],
+      "evidence": [
+        "images/logokelas-logo.jpg",
+        "images/potoklas.jpeg"
+      ],
+      "copy": {
+        "heading": "KELAS 7K",
+        "body": [
+          "SMP Negeri 3 Luwuk. Lihat jadwal, pengurus, dan kegiatan kelas di sini."
+        ],
+        "callsToAction": [
+          {
+            "label": "Lihat jadwal",
+            "target": "schedule.html"
+          },
+          {
+            "label": "Buka galeri",
+            "target": "#galeri"
+          }
+        ]
+      },
+      "layout": "Referensi desktop 1506×1051: header hitam setinggi 6% gambar; bidang putih memenuhi sisanya. Wordmark hitam selebar 90% bidang, terpusat pada 51% tinggi bidang. Satu foto kelas menumpang di sisi kiri wordmark, sekitar 16% lebar dan 29% tinggi bidang. Referensi mobile 768×2048: header setinggi 5%; wordmark selebar 90% terpusat pada 51% tinggi bidang; foto tidak ditampilkan. Adaptasi mempertahankan wordmark besar dan ruang kosong, memakai foto kelas yang tersedia pada desktop. Logo tetap di header.",
+      "motion": {
+        "purpose": "spatial_continuity",
+        "trigger": "load",
+        "behavior": "Judul bergerak naik 12px dan tampil selama 550ms; foto menyusul 80ms, bergerak dari kiri 16px selama 550ms. Header tidak bergerak.",
+        "durationMs": 550,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "reducedMotion": "Tampilkan judul dan foto langsung tanpa gerak."
+      },
+      "componentNeeds": [],
+      "assetNeeds": [
+        "images/logokelas-logo.jpg",
+        "images/potoklas.jpeg"
+      ],
+      "transformation": {
+        "compact": "Wordmark tetap besar dan terpusat; foto menjadi bidang lebar di bawahnya, urutan judul, foto, lalu tautan tetap.",
+        "medium": "Wordmark memenuhi 88% lebar; foto berada di kiri bawah wordmark tanpa menutupi teks.",
+        "expanded": "Ikuti komposisi desktop referensi: bidang lapang, wordmark besar terpusat, foto kelas menumpang di huruf awal."
+      }
+    },
+    {
+      "id": "tentang",
+      "layoutFamily": "about",
+      "layoutCases": [
+        "obvia-07-about"
+      ],
+      "referenceDirectionId": "obvia-07-about",
+      "purpose": "Memberi gambaran ringkas tentang kelas dan isi situs.",
+      "userQuestion": "Apa yang bisa ditemukan di situs kelas ini?",
+      "stage": "orient",
+      "dependencies": [
+        "hero_kelas"
+      ],
+      "evidence": [
+        "Informasi jumlah siswa dalam proyek",
+        "Halaman jadwal, piket, struktur, galeri, dan buku tamu yang sudah ada"
+      ],
+      "copy": {
+        "heading": "Kelas 7K, SMP Negeri 3 Luwuk. Situs ini memuat jadwal, piket, pengurus, galeri kegiatan, dan buku tamu.",
+        "body": [
+          "Jumlah siswa: gunakan angka yang tercantum pada situs saat ini."
+        ],
+        "callsToAction": []
+      },
+      "layout": "Referensi desktop 1824×1024: heading tebal rata kiri menempati 43% lebar dan 31% tinggi area atas; empat metrik berbaris dekat bagian bawah. Tidak ada media. Referensi mobile 973×1630: heading rata kiri dalam enam baris, lalu metrik tersusun satu kolom. Adaptasi hanya menampilkan nilai jumlah siswa yang sudah tercatat, tanpa angka tambahan.",
+      "motion": {
+        "purpose": "none",
+        "trigger": "none",
+        "behavior": "Konten statis dan langsung terbaca.",
+        "durationMs": 0,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "reducedMotion": "Tetap statis."
+      },
+      "componentNeeds": [],
+      "assetNeeds": [],
+      "transformation": {
+        "compact": "Heading tetap rata kiri dan seluruh teks tersedia; jumlah siswa tampil di bawah teks.",
+        "medium": "Heading dan nilai jumlah siswa memakai dua kolom.",
+        "expanded": "Heading dominan rata kiri; nilai jumlah siswa ditempatkan terpisah di bawahnya."
+      }
+    },
+    {
+      "id": "galeri",
+      "layoutFamily": "feature",
+      "layoutCases": [
+        "lexedge-11-blog"
+      ],
+      "referenceDirectionId": "lexedge-11-blog",
+      "purpose": "Menampilkan foto kegiatan kelas yang telah tersedia.",
+      "userQuestion": "Seperti apa kegiatan kelas yang terdokumentasi?",
+      "stage": "evaluate",
+      "dependencies": [
+        "tentang"
+      ],
+      "evidence": [
+        "images/potoklas2.jpeg",
+        "images/potoklas3.jpeg",
+        "images/potoklas4.jpeg",
+        "images/potoklas5.jpeg",
+        "images/potoklas6.jpeg",
+        "images/haribatik1.jpeg",
+        "images/haribatik2.jpeg",
+        "images/haribatik3.jpeg",
+        "images/haribatik4.jpeg",
+        "images/haribatik5.jpeg",
+        "images/haribatik6.jpeg"
+      ],
+      "copy": {
+        "heading": "Foto kegiatan kelas 7K",
+        "body": [
+          "Pilihan foto kelas dan kegiatan yang sudah ada di galeri."
+        ],
+        "callsToAction": [
+          {
+            "label": "Lihat semua foto",
+            "target": "galeri.html"
+          }
+        ]
+      },
+      "layout": "Referensi desktop 1431×1076: judul terpusat di atas; dua foto besar berdampingan, masing-masing sekitar 48% lebar konten dengan rasio lanskap; caption tepat di bawah foto. Referensi mobile 957×1644: judul terpusat, foto satu kolom selebar 88%, caption di bawah tiap foto. Gunakan gambar proyek yang ada, pertahankan rasio sumber, dan jangan menutupi wajah.",
+      "motion": {
+        "purpose": "spatial_continuity",
+        "trigger": "scroll_enter",
+        "behavior": "Grup foto yang masih di bawah viewport tampil dari bawah 10px dan opacity 0 ke posisi akhir selama 500ms; caption menyusul 80ms. Jalankan sekali lalu unobserve.",
+        "durationMs": 500,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "reducedMotion": "Foto dan caption langsung terlihat tanpa animasi."
+      },
+      "componentNeeds": [],
+      "assetNeeds": [
+        "images/potoklas2.jpeg",
+        "images/potoklas3.jpeg",
+        "images/potoklas4.jpeg",
+        "images/potoklas5.jpeg",
+        "images/potoklas6.jpeg",
+        "images/haribatik1.jpeg",
+        "images/haribatik2.jpeg",
+        "images/haribatik3.jpeg",
+        "images/haribatik4.jpeg",
+        "images/haribatik5.jpeg",
+        "images/haribatik6.jpeg"
+      ],
+      "transformation": {
+        "compact": "Foto tetap satu per baris, lengkap dengan caption dan urutan galeri.",
+        "medium": "Dua foto lanskap per baris dengan caption tepat di bawah masing-masing.",
+        "expanded": "Dua foto lanskap besar berdampingan mengikuti referensi; setiap caption melekat pada fotonya."
+      }
+    },
+    {
+      "id": "jadwal_pelajaran",
+      "layoutFamily": "feature",
+      "layoutCases": [
+        "fabrica-14-blog"
+      ],
+      "referenceDirectionId": "fabrica-14-blog",
+      "purpose": "Membantu siswa melihat jadwal mingguan.",
+      "userQuestion": "Pelajaran apa yang berlangsung pada hari tertentu?",
+      "stage": "act",
+      "dependencies": [
+        "tentang"
+      ],
+      "evidence": [
+        "Jadwal mingguan yang sudah ada di schedule.html"
+      ],
+      "copy": {
+        "heading": "Jadwal pelajaran",
+        "body": [
+          "Pilih hari untuk melihat pelajaran sesuai jadwal kelas."
+        ],
+        "callsToAction": [
+          {
+            "label": "Buka jadwal lengkap",
+            "target": "schedule.html"
+          }
+        ]
+      },
+      "layout": "Referensi desktop 1568×1056: heading besar rata kiri pada sisi atas, teks pengantar di kolom kanan, lalu item konten dalam baris. Adaptasi menampilkan jadwal sebagai tabel semantik, bukan kartu dekoratif. Referensi mobile tidak tersedia; gunakan heading dan deskripsi di atas daftar satu kolom per hari, tanpa gulir horizontal.",
+      "motion": {
+        "purpose": "explanation",
+        "trigger": "scroll_enter",
+        "behavior": "Baris jadwal yang masih di bawah viewport tampil berurutan dengan opacity dan perpindahan vertikal 8px selama 500ms; jarak 70ms dan jeda total maksimal 210ms. Jalankan sekali.",
+        "durationMs": 500,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "reducedMotion": "Semua baris jadwal langsung terlihat tanpa penundaan."
+      },
+      "componentNeeds": [],
+      "assetNeeds": [],
+      "transformation": {
+        "compact": "Tampilkan hari sebagai judul dan pelajaran sebagai daftar berurutan tanpa menghilangkan data.",
+        "medium": "Tabel semantik dua kolom untuk hari dan pelajaran.",
+        "expanded": "Tabel jadwal lengkap memanfaatkan ruang horizontal; navigasi hari tetap tersedia."
+      }
+    },
+    {
+      "id": "struktur_kelas",
+      "layoutFamily": "feature",
+      "layoutCases": [
+        "fabrica-10-case-study"
+      ],
+      "referenceDirectionId": "fabrica-10-case-study",
+      "purpose": "Menampilkan wali kelas dan pengurus yang sudah tercantum.",
+      "userQuestion": "Siapa wali kelas dan pengurus kelas?",
+      "stage": "evaluate",
+      "dependencies": [
+        "jadwal_pelajaran"
+      ],
+      "evidence": [
+        "Daftar wali kelas dan pengurus dalam structure.html"
+      ],
+      "copy": {
+        "heading": "Struktur kelas 7K",
+        "body": [
+          "Nama wali kelas dan pengurus mengikuti daftar yang sudah tercantum di halaman struktur."
+        ],
+        "callsToAction": [
+          {
+            "label": "Lihat struktur lengkap",
+            "target": "structure.html"
+          }
+        ]
+      },
+      "layout": "Referensi desktop 1774×888: satu bidang media utama lebar sekitar 49% berdampingan dengan satu kolom informasi dan dua bidang kecil bertumpuk. Adaptasi menghilangkan media dan angka yang tidak relevan, lalu memakai ruang utama untuk daftar wali kelas dan pengurus serta kolom samping untuk nama dan peran. Referensi mobile tidak tersedia; susun judul, wali kelas, lalu daftar pengurus dalam satu kolom tanpa memangkas nama.",
+      "motion": {
+        "purpose": "none",
+        "trigger": "none",
+        "behavior": "Daftar teks statis dan langsung terbaca.",
+        "durationMs": 0,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "reducedMotion": "Tetap statis."
+      },
+      "componentNeeds": [],
+      "assetNeeds": [],
+      "transformation": {
+        "compact": "Nama wali kelas dan pengurus tampil dalam daftar satu kolom dengan label peran.",
+        "medium": "Judul dan wali kelas di atas; daftar pengurus menggunakan dua kolom bila muat.",
+        "expanded": "Gunakan bidang utama untuk struktur dan kolom samping untuk ringkasan peran, tanpa angka atau media rekaan."
+      }
+    },
+    {
+      "id": "jadwal_piket",
+      "layoutFamily": "how_it_works",
+      "layoutCases": [
+        "fabrica-06-process"
+      ],
+      "referenceDirectionId": "fabrica-06-process",
+      "purpose": "Menunjukkan pembagian piket per hari.",
+      "userQuestion": "Siapa yang bertugas piket hari ini?",
+      "stage": "act",
+      "dependencies": [
+        "struktur_kelas"
+      ],
+      "evidence": [
+        "Jadwal piket yang sudah ada di Piket.html"
+      ],
+      "copy": {
+        "heading": "Jadwal piket",
+        "body": [
+          "Cari hari untuk melihat nama teman yang bertugas."
+        ],
+        "callsToAction": [
+          {
+            "label": "Buka jadwal piket",
+            "target": "Piket.html"
+          }
+        ]
+      },
+      "layout": "Referensi desktop 1506×1045: judul terpusat di atas, item ringkasan berjajar, dan bidang media besar di bawah. Adaptasi mempertahankan judul dan urutan hari tetapi menghilangkan media dekoratif; jadwal berbentuk daftar semantik satu baris per hari. Referensi mobile 783×2048 menumpuk item menjadi baris vertikal.",
+      "motion": {
+        "purpose": "none",
+        "trigger": "none",
+        "behavior": "Jadwal terlihat langsung agar tugas harian cepat ditemukan.",
+        "durationMs": 0,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "reducedMotion": "Tetap terlihat langsung."
+      },
+      "componentNeeds": [],
+      "assetNeeds": [],
+      "transformation": {
+        "compact": "Daftar hari dan nama bertumpuk, lengkap dan berurutan.",
+        "medium": "Daftar dua kolom hari dengan nama di sebelahnya.",
+        "expanded": "Baris hari disusun mendatar; seluruh nama tetap terlihat."
+      }
+    },
+    {
+      "id": "buku_tamu",
+      "layoutFamily": "faq",
+      "layoutCases": [
+        "nubo-08-faq"
+      ],
+      "referenceDirectionId": "nubo-08-faq",
+      "purpose": "Mempertahankan fungsi pengunjung mengirim pesan.",
+      "userQuestion": "Bagaimana cara meninggalkan pesan untuk kelas?",
+      "stage": "act",
+      "dependencies": [
+        "jadwal_piket"
+      ],
+      "evidence": [
+        "Form buku tamu yang tersedia di beranda"
+      ],
+      "copy": {
+        "heading": "Buku tamu",
+        "body": [
+          "Tinggalkan pesan untuk kelas 7K."
+        ],
+        "callsToAction": [
+          {
+            "label": "Kirim pesan",
+            "target": "#buku-tamu-form"
+          }
+        ]
+      },
+      "layout": "Referensi desktop 1506×1056: judul terpusat, pengantar singkat, lalu baris berbingkai dengan ikon dan kontrol di sisi kanan. Adaptasi memakai bidang nama dan pesan serta tombol kirim. Referensi mobile 950×1818 menumpuk heading, pengantar, lalu kontrol dalam satu kolom; label tetap dekat dengan input.",
+      "motion": {
+        "purpose": "feedback",
+        "trigger": "press",
+        "behavior": "Saat tombol kirim ditekan atau difokuskan, latar dan label berubah bersama selama 160ms; status pengiriman diumumkan secara semantik.",
+        "durationMs": 160,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "reducedMotion": "Umpan balik warna dan status tetap tersedia tanpa perpindahan."
+      },
+      "componentNeeds": [],
+      "assetNeeds": [],
+      "transformation": {
+        "compact": "Label, input nama, input pesan, dan tombol kirim ditumpuk dalam urutan baca.",
+        "medium": "Form ditempatkan di bawah heading terpusat dengan input selebar konten.",
+        "expanded": "Heading dan pengantar terpusat; form menggunakan lebar konten utama dengan kontrol jelas."
+      }
+    },
+    {
+      "id": "informasi_sekolah",
+      "layoutFamily": "cta",
+      "layoutCases": [
+        "lexedge-13-cta"
+      ],
+      "referenceDirectionId": "lexedge-13-cta",
+      "purpose": "Memberi akses ke informasi sekolah dan kontak yang tersedia.",
+      "userQuestion": "Di mana menemukan informasi dan kontak sekolah?",
+      "stage": "continue",
+      "dependencies": [
+        "buku_tamu"
+      ],
+      "evidence": [
+        "Informasi sekolah dan kontak yang sudah tersedia di proyek"
+      ],
+      "copy": {
+        "heading": "Informasi sekolah dan kontak",
+        "body": [
+          "Gunakan informasi yang tercantum saat ini untuk menghubungi sekolah."
+        ],
+        "callsToAction": [
+          {
+            "label": "Lihat informasi sekolah",
+            "target": "#kontak-sekolah"
+          }
+        ]
+      },
+      "layout": "Referensi desktop 1554×1016: satu bidang besar bersudut membulat; label kecil dan judul berada di tengah, lalu tombol di bawah. Referensi mobile 1100×1644 mempertahankan bidang tunggal dan susunan vertikal. Adaptasi menempatkan detail kontak yang sudah ada di bawah heading dengan tautan berlabel jelas.",
+      "motion": {
+        "purpose": "none",
+        "trigger": "none",
+        "behavior": "Informasi kontak statis dan langsung terbaca.",
+        "durationMs": 0,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "reducedMotion": "Tetap statis."
+      },
+      "componentNeeds": [],
+      "assetNeeds": [],
+      "transformation": {
+        "compact": "Judul, detail kontak, dan tautan ditumpuk dengan urutan tetap.",
+        "medium": "Kontak ditampilkan dalam dua kolom di bawah heading.",
+        "expanded": "Satu bidang lebar dengan heading terpusat, detail faktual, lalu tautan kontak."
+      }
+    },
+    {
+      "id": "media_sosial",
+      "layoutFamily": "social_proof",
+      "layoutCases": [
+        "obvia-10-clients"
+      ],
+      "referenceDirectionId": "obvia-10-clients",
+      "purpose": "Menghubungkan pengunjung ke akun media sosial kelas yang tersedia.",
+      "userQuestion": "Di mana akun media sosial kelas?",
+      "stage": "continue",
+      "dependencies": [
+        "informasi_sekolah"
+      ],
+      "evidence": [
+        "Tautan akun media sosial yang sudah tercantum di sosmed.html"
+      ],
+      "copy": {
+        "heading": "Media sosial kelas",
+        "body": [
+          "Buka akun kelas melalui tautan yang tersedia."
+        ],
+        "callsToAction": [
+          {
+            "label": "Buka media sosial kelas",
+            "target": "sosmed.html"
+          }
+        ]
+      },
+      "layout": "Referensi desktop 2030×800: judul besar rata kiri dan penanda kecil di kanan; daftar disusun dalam kisi 4 kolom × 2 baris dengan garis pembatas. Adaptasi menampilkan hanya akun yang tercantum, sebagai tautan teks pada kisi bergaris tipis. Referensi mobile tidak tersedia; gunakan satu kolom yang mempertahankan urutan dan ukuran target sentuh.",
+      "motion": {
+        "purpose": "none",
+        "trigger": "none",
+        "behavior": "Tautan akun statis dan jelas.",
+        "durationMs": 0,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "reducedMotion": "Tetap statis."
+      },
+      "componentNeeds": [],
+      "assetNeeds": [],
+      "transformation": {
+        "compact": "Tautan akun disusun satu kolom dan seluruh nama akun terlihat.",
+        "medium": "Tautan akun berada dalam dua kolom dengan garis pemisah.",
+        "expanded": "Kisi tipis mengikuti proporsi referensi, hingga empat kolom sesuai jumlah akun."
+      }
+    },
+    {
+      "id": "footer",
+      "layoutFamily": "footer",
+      "layoutCases": [
+        "canvasly-08-footer"
+      ],
+      "referenceDirectionId": "canvasly-08-footer",
+      "purpose": "Menutup halaman dan menyediakan akses ringkas ke navigasi serta identitas kelas.",
+      "userQuestion": "Bagaimana kembali ke halaman utama atau menemukan tautan penting?",
+      "stage": "continue",
+      "dependencies": [
+        "media_sosial"
+      ],
+      "evidence": [
+        "images/logokelas-logo.jpg",
+        "Nama kelas dan sekolah yang tercantum pada proyek"
+      ],
+      "copy": {
+        "heading": "Kelas 7K",
+        "body": [
+          "SMP Negeri 3 Luwuk"
+        ],
+        "callsToAction": [
+          {
+            "label": "Kembali ke beranda",
+            "target": "/"
+          }
+        ]
+      },
+      "layout": "Referensi desktop 1504×1024: logo kiri atas, tautan sosial di tengah atas, tombol menu di kanan; headline besar tiga baris terpusat; tombol di bawah; informasi legal di bagian bawah. Referensi mobile 850×1850: logo dan menu di atas, tautan sosial di tengah sebelum headline empat baris; tombol di bawah; tautan dan hak cipta di bagian akhir. Adaptasi mengganti identitas dan tautan dengan informasi kelas yang tersedia serta mempertahankan ruang kosong besar.",
+      "motion": {
+        "purpose": "feedback",
+        "trigger": "hover",
+        "behavior": "Tautan dan tombol mengubah warna permukaan dan teks bersama selama 180ms; fokus keyboard menampilkan ring kontras.",
+        "durationMs": 180,
+        "easing": "cubic-bezier(0.23, 1, 0.32, 1)",
+        "reducedMotion": "Umpan balik warna dan fokus tetap tersedia tanpa gerak."
+      },
+      "componentNeeds": [],
+      "assetNeeds": [
+        "images/logokelas-logo.jpg"
+      ],
+      "transformation": {
+        "compact": "Logo dan menu di atas, tautan sosial di tengah, judul dan tombol di bawah, tautan lain di bagian akhir.",
+        "medium": "Pertahankan urutan vertikal mobile dengan headline tiga baris bila ruang cukup.",
+        "expanded": "Ikuti komposisi desktop: identitas atas, headline besar terpusat, tombol, lalu tautan dan hak cipta."
+      }
+    }
+  ],
+  "responsive": [
+    "Breakpoint utama sekitar 760px mengubah navigasi horizontal menjadi tombol menu.",
+    "Pertahankan urutan baca dan urutan DOM pada semua lebar.",
+    "Jadwal pelajaran dan piket berubah menjadi daftar vertikal agar tidak memerlukan gulir horizontal.",
+    "Foto galeri mempertahankan rasio sumber dan wajah tetap berada dalam crop."
+  ],
+  "interactions": [
+    "Navigasi membuka dan menutup dengan tombol aria-expanded dan aria-controls.",
+    "Tautan navigasi menggulir ke target bagian atau membuka halaman yang disebutkan.",
+    "Buku tamu mempertahankan pengiriman pesan yang telah tersedia dan memberi umpan balik status.",
+    "Semua kontrol memiliki hover, fokus keyboard, dan active state yang terlihat."
+  ],
+  "acceptanceCriteria": [
+    "Semua nama, jumlah siswa, jadwal, foto, tautan sosial, kontak, dan fungsi memakai data yang sudah tersedia.",
+    "Hero mempertahankan wordmark besar dan komposisi lapang pada desktop dan mobile.",
+    "Galeri memakai foto proyek yang tersedia, tanpa foto stok atau caption kegiatan rekaan.",
+    "Semua bagian dapat dibaca dan digunakan pada layar kecil.",
+    "Hero memiliki animasi saat muat; reveal foto berjalan sekali saat scroll; prefers-reduced-motion menampilkan konten langsung.",
+    "Navigasi, form, dan tautan dapat digunakan dengan keyboard serta memiliki fokus terlihat.",
+    "Palet dan keluarga font tetap mengikuti brand system."
+  ]
+}

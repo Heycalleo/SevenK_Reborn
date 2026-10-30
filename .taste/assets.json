@@ -1,0 +1,326 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "images/logokelas-logo.jpg",
+      "kind": "image",
+      "status": "existing",
+      "purpose": "Logo kelas untuk header dan footer.",
+      "requirements": [
+        "Salin atau pertahankan berkas lokal proyek di tujuan yang tercatat."
+      ],
+      "role": "logo",
+      "sectionIds": [
+        "hero_kelas",
+        "footer"
+      ],
+      "aspectRatio": "160:160",
+      "composition": "Logo persegi utuh, rata tengah, tanpa pemotongan atau teks tambahan.",
+      "source": {
+        "kind": "project",
+        "reference": "images/logokelas-logo.jpg",
+        "license": "Aset lokal proyek."
+      },
+      "destination": "images/logokelas-logo.jpg"
+    },
+    {
+      "id": "images/potoklas.jpeg",
+      "kind": "image",
+      "status": "existing",
+      "purpose": "Foto kelas pada hero.",
+      "requirements": [
+        "Pertahankan foto kelas yang tersedia.",
+        "Jaga wajah tetap terlihat saat crop responsif."
+      ],
+      "role": "photography",
+      "sectionIds": [
+        "hero_kelas"
+      ],
+      "aspectRatio": "720:1280",
+      "composition": "Foto potret kelas, pertahankan momen dan wajah; crop responsif tanpa menutupi subjek utama.",
+      "source": {
+        "kind": "project",
+        "reference": "images/potoklas.jpeg",
+        "license": "Aset lokal proyek."
+      },
+      "destination": "images/potoklas.jpeg"
+    },
+    {
+      "id": "images/potoklas2.jpeg",
+      "kind": "image",
+      "status": "existing",
+      "purpose": "Foto galeri kelas.",
+      "requirements": [
+        "Gunakan foto asli proyek dan caption faktual."
+      ],
+      "role": "photography",
+      "sectionIds": [
+        "galeri"
+      ],
+      "aspectRatio": "720:1280",
+      "composition": "Foto potret; pertahankan subjek dan wajah dalam crop responsif.",
+      "source": {
+        "kind": "project",
+        "reference": "images/potoklas2.jpeg",
+        "license": "Aset lokal proyek."
+      },
+      "destination": "images/potoklas2.jpeg"
+    },
+    {
+      "id": "images/potoklas3.jpeg",
+      "kind": "image",
+      "status": "existing",
+      "purpose": "Foto galeri kelas.",
+      "requirements": [
+        "Gunakan foto asli proyek dan caption faktual."
+      ],
+      "role": "photography",
+      "sectionIds": [
+        "galeri"
+      ],
+      "aspectRatio": "720:1280",
+      "composition": "Foto potret; pertahankan subjek dan wajah dalam crop responsif.",
+      "source": {
+        "kind": "project",
+        "reference": "images/potoklas3.jpeg",
+        "license": "Aset lokal proyek."
+      },
+      "destination": "images/potoklas3.jpeg"
+    },
+    {
+      "id": "images/potoklas4.jpeg",
+      "kind": "image",
+      "status": "existing",
+      "purpose": "Foto galeri kelas.",
+      "requirements": [
+        "Gunakan foto asli proyek dan caption faktual."
+      ],
+      "role": "photography",
+      "sectionIds": [
+        "galeri"
+      ],
+      "aspectRatio": "720:1280",
+      "composition": "Foto potret; pertahankan subjek dan wajah dalam crop responsif.",
+      "source": {
+        "kind": "project",
+        "reference": "images/potoklas4.jpeg",
+        "license": "Aset lokal proyek."
+      },
+      "destination": "images/potoklas4.jpeg"
+    },
+    {
+      "id": "images/potoklas5.jpeg",
+      "kind": "image",
+      "status": "existing",
+      "purpose": "Foto galeri kelas.",
+      "requirements": [
+        "Gunakan foto asli proyek dan caption faktual."
+      ],
+      "role": "photography",
+      "sectionIds": [
+        "galeri"
+      ],
+      "aspectRatio": "720:1280",
+      "composition": "Foto potret; pertahankan subjek dan wajah dalam crop responsif.",
+      "source": {
+        "kind": "project",
+        "reference": "images/potoklas5.jpeg",
+        "license": "Aset lokal proyek."
+      },
+      "destination": "images/potoklas5.jpeg"
+    },
+    {
+      "id": "images/potoklas6.jpeg",
+      "kind": "image",
+      "status": "existing",
+      "purpose": "Foto galeri kelas.",
+      "requirements": [
+        "Gunakan foto asli proyek dan caption faktual."
+      ],
+      "role": "photography",
+      "sectionIds": [
+        "galeri"
+      ],
+      "aspectRatio": "720:1280",
+      "composition": "Foto potret; pertahankan subjek dan wajah dalam crop responsif.",
+      "source": {
+        "kind": "project",
+        "reference": "images/potoklas6.jpeg",
+        "license": "Aset lokal proyek."
+      },
+      "destination": "images/potoklas6.jpeg"
+    },
+    {
+      "id": "images/haribatik1.jpeg",
+      "kind": "image",
+      "status": "existing",
+      "purpose": "Foto kegiatan untuk galeri kelas.",
+      "requirements": [
+        "Gunakan foto asli proyek dan caption faktual."
+      ],
+      "role": "photography",
+      "sectionIds": [
+        "galeri"
+      ],
+      "aspectRatio": "1280:720",
+      "composition": "Foto lanskap kegiatan kelas; pertahankan konteks dan wajah, crop seperlunya tanpa menutup subjek.",
+      "source": {
+        "kind": "project",
+        "reference": "images/haribatik1.jpeg",
+        "license": "Aset lokal proyek."
+      },
+      "destination": "images/haribatik1.jpeg"
+    },
+    {
+      "id": "images/haribatik2.jpeg",
+      "kind": "image",
+      "status": "existing",
+      "purpose": "Foto kegiatan untuk galeri kelas.",
+      "requirements": [
+        "Gunakan foto asli proyek dan caption faktual."
+      ],
+      "role": "photography",
+      "sectionIds": [
+        "galeri"
+      ],
+      "aspectRatio": "1280:720",
+      "composition": "Foto lanskap kegiatan kelas; pertahankan konteks dan wajah, crop seperlunya tanpa menutup subjek.",
+      "source": {
+        "kind": "project",
+        "reference": "images/haribatik2.jpeg",
+        "license": "Aset lokal proyek."
+      },
+      "destination": "images/haribatik2.jpeg"
+    },
+    {
+      "id": "images/haribatik3.jpeg",
+      "kind": "image",
+      "status": "existing",
+      "purpose": "Foto kegiatan untuk galeri kelas.",
+      "requirements": [
+        "Gunakan foto asli proyek dan caption faktual."
+      ],
+      "role": "photography",
+      "sectionIds": [
+        "galeri"
+      ],
+      "aspectRatio": "1280:720",
+      "composition": "Foto lanskap kegiatan kelas; pertahankan konteks dan wajah, crop seperlunya tanpa menutup subjek.",
+      "source": {
+        "kind": "project",
+        "reference": "images/haribatik3.jpeg",
+        "license": "Aset lokal proyek."
+      },
+      "destination": "images/haribatik3.jpeg"
+    },
+    {
+      "id": "images/haribatik4.jpeg",
+      "kind": "image",
+      "status": "existing",
+      "purpose": "Foto kegiatan untuk galeri kelas.",
+      "requirements": [
+        "Gunakan foto asli proyek dan caption faktual."
+      ],
+      "role": "photography",
+      "sectionIds": [
+        "galeri"
+      ],
+      "aspectRatio": "1280:720",
+      "composition": "Foto lanskap kegiatan kelas; pertahankan konteks dan wajah, crop seperlunya tanpa menutup subjek.",
+      "source": {
+        "kind": "project",
+        "reference": "images/haribatik4.jpeg",
+        "license": "Aset lokal proyek."
+      },
+      "destination": "images/haribatik4.jpeg"
+    },
+    {
+      "id": "images/haribatik5.jpeg",
+      "kind": "image",
+      "status": "existing",
+      "purpose": "Foto kegiatan untuk galeri kelas.",
+      "requirements": [
+        "Gunakan foto asli proyek dan caption faktual."
+      ],
+      "role": "photography",
+      "sectionIds": [
+        "galeri"
+      ],
+      "aspectRatio": "1280:720",
+      "composition": "Foto lanskap kegiatan kelas; pertahankan konteks dan wajah, crop seperlunya tanpa menutup subjek.",
+      "source": {
+        "kind": "project",
+        "reference": "images/haribatik5.jpeg",
+        "license": "Aset lokal proyek."
+      },
+      "destination": "images/haribatik5.jpeg"
+    },
+    {
+      "id": "images/haribatik6.jpeg",
+      "kind": "image",
+      "status": "existing",
+      "purpose": "Foto kegiatan untuk galeri kelas.",
+      "requirements": [
+        "Gunakan foto asli proyek dan caption faktual."
+      ],
+      "role": "photography",
+      "sectionIds": [
+        "galeri"
+      ],
+      "aspectRatio": "1280:720",
+      "composition": "Foto lanskap kegiatan kelas; pertahankan konteks dan wajah, crop seperlunya tanpa menutup subjek.",
+      "source": {
+        "kind": "project",
+        "reference": "images/haribatik6.jpeg",
+        "license": "Aset lokal proyek."
+      },
+      "destination": "images/haribatik6.jpeg"
+    },
+    {
+      "id": "bricolage_grotesque_font",
+      "kind": "font",
+      "status": "needed",
+      "purpose": "Typeface judul dan wordmark kelas.",
+      "requirements": [
+        "Dapatkan berkas font Bricolage Grotesque lokal untuk bobot 500, 700, dan 800 yang tersedia.",
+        "Gunakan sumber resmi Google Fonts atau sumber resmi keluarga font; sertakan lisensi dan catat tiap berkas font."
+      ],
+      "role": "font",
+      "sectionIds": [
+        "hero_kelas",
+        "tentang",
+        "galeri",
+        "jadwal_pelajaran",
+        "struktur_kelas",
+        "jadwal_piket",
+        "buku_tamu",
+        "informasi_sekolah",
+        "media_sosial",
+        "footer"
+      ]
+    },
+    {
+      "id": "dm_sans_font",
+      "kind": "font",
+      "status": "needed",
+      "purpose": "Typeface teks isi, navigasi, kontrol, dan metadata.",
+      "requirements": [
+        "Dapatkan berkas font DM Sans lokal untuk bobot 400, 500, dan 700 yang tersedia.",
+        "Gunakan sumber resmi Google Fonts atau sumber resmi keluarga font; sertakan lisensi dan catat tiap berkas font."
+      ],
+      "role": "font",
+      "sectionIds": [
+        "hero_kelas",
+        "tentang",
+        "galeri",
+        "jadwal_pelajaran",
+        "struktur_kelas",
+        "jadwal_piket",
+        "buku_tamu",
+        "informasi_sekolah",
+        "media_sosial",
+        "footer"
+      ]
+    }
+  ]
+}

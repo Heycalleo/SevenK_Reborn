@@ -1,0 +1,273 @@
+{
+  "version": 1,
+  "foundation": {
+    "strategy": "preserve",
+    "existingAssets": [
+      "images/logokelas-logo.jpg",
+      "images/logokelas.jpeg",
+      "images/potoklas.jpeg",
+      "images/potoklas-480.jpg",
+      "images/potoklas2.jpeg through images/potoklas6.jpeg",
+      "images/haribatik1.jpeg through images/haribatik6.jpeg",
+      "styles.css palette and typography tokens"
+    ],
+    "assetActions": [
+      {
+        "asset": "images/logokelas-logo.jpg",
+        "action": "protect",
+        "reason": "Existing class logo identifies the site and appears in its header."
+      },
+      {
+        "asset": "images/potoklas.jpeg and images/potoklas-480.jpg",
+        "action": "preserve",
+        "reason": "Existing class photo anchors the homepage in the real class."
+      },
+      {
+        "asset": "images/potoklas2.jpeg through images/potoklas6.jpeg and images/haribatik1.jpeg through images/haribatik6.jpeg",
+        "action": "preserve",
+        "reason": "Existing class and activity photographs support the gallery."
+      },
+      {
+        "asset": "styles.css color and typography tokens",
+        "action": "preserve",
+        "reason": "The palette and font families are established project identity inputs."
+      }
+    ],
+    "lockedDecisions": [
+      "Keep the existing logo and class photographs.",
+      "Keep the green, cream, and sunflower palette.",
+      "Keep Bricolage Grotesque headings and DM Sans body text.",
+      "Retain the existing pages, navigation, and familiar controls."
+    ],
+    "assumptions": [
+      "Use the light theme as the primary direction and retain dark mode as an alternate.",
+      "Use references for spacing, composition, and image prominence while preserving the class identity."
+    ]
+  },
+  "creativeDirection": {
+    "summary": "A direct, photo-led class site with editorial spacing and the practical feel of a shared class noticeboard.",
+    "traits": [
+      {
+        "quality": "Personal and specific",
+        "boundary": "not sentimental slogans or generic claims about growing together"
+      },
+      {
+        "quality": "Clear and practical",
+        "boundary": "not a dense dashboard or decorative box grid"
+      },
+      {
+        "quality": "Warm and recognizable",
+        "boundary": "not a borrowed agency or luxury identity"
+      }
+    ],
+    "productiveTension": "Confident headings and real class photos sit alongside casual Indonesian copy and useful school information.",
+    "signatureDevice": {
+      "description": "The existing sunflower-yellow underline beneath section headings.",
+      "status": "existing",
+      "invariants": [
+        "Keep it short and horizontal.",
+        "Use it beneath section or page headings that already have this treatment.",
+        "Do not repeat it inside cards or beside every label."
+      ]
+    },
+    "restraint": "Use mostly flat cream and white surfaces. Keep green for actions and selected states, and sunflower yellow for heading accents. Avoid gradients and decorative color blocks.",
+    "avoid": [
+      "Repeated memory and togetherness slogans",
+      "Cards around ordinary paragraphs",
+      "Multiple competing accent colors",
+      "Heavy shadows and glass effects",
+      "Stock imagery presented as class moments"
+    ]
+  },
+  "colorPalette": [
+    {
+      "name": "Light Canvas",
+      "value": "#F2F1E0",
+      "usage": "Dominant. canvas token in the light theme."
+    },
+    {
+      "name": "Light Surface",
+      "value": "#FBF9EC",
+      "usage": "Dominant. surface token in the light theme."
+    },
+    {
+      "name": "Light Surface alt",
+      "value": "#E6EAD0",
+      "usage": "Supporting. surface alt token in the light theme."
+    },
+    {
+      "name": "Light Text",
+      "value": "#232C14",
+      "usage": "Semantic. text token in the light theme."
+    },
+    {
+      "name": "Light Text muted",
+      "value": "#55603A",
+      "usage": "Semantic. text muted token in the light theme."
+    },
+    {
+      "name": "Light Divider",
+      "value": "#D9D8CA",
+      "usage": "Semantic. divider token in the light theme."
+    },
+    {
+      "name": "Light Control border",
+      "value": "#6B6A5B",
+      "usage": "Semantic. control border token in the light theme."
+    },
+    {
+      "name": "Light Accent",
+      "value": "#4A5A1F",
+      "usage": "Sparse accent. accent token in the light theme."
+    },
+    {
+      "name": "Light Accent hover",
+      "value": "#333F14",
+      "usage": "Semantic. accent hover token in the light theme."
+    },
+    {
+      "name": "Light On accent",
+      "value": "#FBF9EC",
+      "usage": "Semantic. on accent token in the light theme."
+    },
+    {
+      "name": "Light Accent text",
+      "value": "#3A490B",
+      "usage": "Sparse accent. accent text token in the light theme."
+    },
+    {
+      "name": "Light Focus ring",
+      "value": "#4A5A1F",
+      "usage": "Semantic. focus ring token in the light theme."
+    },
+    {
+      "name": "Dark Canvas",
+      "value": "#14180D",
+      "usage": "Dominant. canvas token in the dark theme."
+    },
+    {
+      "name": "Dark Surface",
+      "value": "#1E2413",
+      "usage": "Dominant. surface token in the dark theme."
+    },
+    {
+      "name": "Dark Surface alt",
+      "value": "#2A321A",
+      "usage": "Supporting. surface alt token in the dark theme."
+    },
+    {
+      "name": "Dark Text",
+      "value": "#EEF0DC",
+      "usage": "Semantic. text token in the dark theme."
+    },
+    {
+      "name": "Dark Text muted",
+      "value": "#B0B894",
+      "usage": "Semantic. text muted token in the dark theme."
+    },
+    {
+      "name": "Dark Divider",
+      "value": "#404439",
+      "usage": "Semantic. divider token in the dark theme."
+    },
+    {
+      "name": "Dark Control border",
+      "value": "#83897B",
+      "usage": "Semantic. control border token in the dark theme."
+    },
+    {
+      "name": "Dark Accent",
+      "value": "#A8BD5A",
+      "usage": "Sparse accent. accent token in the dark theme."
+    },
+    {
+      "name": "Dark Accent hover",
+      "value": "#C3D47F",
+      "usage": "Semantic. accent hover token in the dark theme."
+    },
+    {
+      "name": "Dark On accent",
+      "value": "#14180D",
+      "usage": "Semantic. on accent token in the dark theme."
+    },
+    {
+      "name": "Dark Accent text",
+      "value": "#9BB04D",
+      "usage": "Sparse accent. accent text token in the dark theme."
+    },
+    {
+      "name": "Dark Focus ring",
+      "value": "#F0C11C",
+      "usage": "Semantic. focus ring token in the dark theme."
+    }
+  ],
+  "typefaces": [
+    {
+      "family": "Bricolage Grotesque",
+      "source": "Existing Google Fonts import in index.html and --font-display in styles.css.",
+      "roles": [
+        "Headings",
+        "Class wordmark text when needed"
+      ],
+      "weights": [
+        500,
+        700,
+        800
+      ]
+    },
+    {
+      "family": "DM Sans",
+      "source": "Existing Google Fonts import in index.html and --font-body in styles.css.",
+      "roles": [
+        "Body text",
+        "Navigation",
+        "Controls",
+        "Metadata"
+      ],
+      "weights": [
+        400,
+        500,
+        700
+      ]
+    }
+  ],
+  "interfaceDirection": "Use a centered content width around 1120px, generous section spacing, and clear heading-to-content gaps. Pair concise hero copy with the existing class photo. Use text-led information blocks and photo-led gallery items. Cards group schedules, people, photos, or controls, not ordinary prose. Keep corners modest, surfaces mostly flat, shadows minimal, and borders limited to controls or grouped lists. Preserve familiar buttons and navigation with visible hover, focus, selected, expanded, and disabled states. Maintain clear heading hierarchy and stack image and text compositions on mobile.",
+  "imageDirection": {
+    "summary": "Use supplied class and activity photographs as the main visual content, preserving natural crops and recognizable moments.",
+    "subjects": [
+      "Class group photographs",
+      "Existing class and school activities represented in the gallery"
+    ],
+    "treatment": "Use clear photographs with restrained corner rounding and minimal overlays. Keep captions factual and short. Crop responsively without obscuring faces.",
+    "avoid": [
+      "Stock photos presented as class moments",
+      "Synthetic portraits",
+      "Abstract graphics instead of available photographs",
+      "Heavy tinting, blur, or layered gradients over photos"
+    ]
+  },
+  "motionDirection": {
+    "summary": "Use brief visible movement to introduce the hero and later photo groups while keeping controls and information immediately usable.",
+    "principles": [
+      "Purpose: establish homepage hierarchy on load; trigger: initial page render; affected relationship: headline enters before the class photo by 80ms; 500-650ms; gentle ease-out.",
+      "Purpose: connect an activity heading to its photographs; trigger: each gallery image group approaching the viewport; affected relationship: image reveals within its existing frame and captions follow by 80ms; 450-600ms; smooth ease-out.",
+      "Purpose: clarify direct interaction; trigger: pointer, keyboard focus, or activation on buttons, navigation, and disclosures; affected relationship: control surface and label respond together; 140-200ms; crisp ease-out."
+    ],
+    "avoid": [
+      "Transitioning every property",
+      "Scale-from-zero entrances",
+      "Hover-only information",
+      "Hiding content when scripting fails or reduced motion is enabled",
+      "Scroll-jacking or replaying reveal animations"
+    ]
+  },
+  "voice": {
+    "summary": "Use short, natural Indonesian sentences. Say what the page contains and how classmates can use it. Keep casual wording where it fits and make only claims supported by the site.",
+    "avoid": [
+      "Overly poetic language about memories and journeys",
+      "Promotional phrases such as 'ruang digital' or 'informasi terpercaya'",
+      "Repeating the same description across pages and footer",
+      "Invented routines, achievements, or class traditions"
+    ]
+  }
+}
