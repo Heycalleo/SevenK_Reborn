@@ -4,79 +4,89 @@
     "strategy": "preserve",
     "existingAssets": [
       "images/logokelas-logo.jpg",
-      "images/logokelas.jpeg",
+      "images/logo-kelas-favicon.jpg",
       "images/potoklas.jpeg",
       "images/potoklas-480.jpg",
       "images/potoklas2.jpeg through images/potoklas6.jpeg",
       "images/haribatik1.jpeg through images/haribatik6.jpeg",
-      "styles.css palette and typography tokens"
+      "images/sumpah pemuda.jpeg and images/sumpah pemuda1.jpeg through images/sumpah pemuda7.jpeg",
+      "images/thumbs/",
+      "assets/fonts/BricolageGrotesque-500.ttf, BricolageGrotesque-700.ttf, BricolageGrotesque-800.ttf",
+      "assets/fonts/DMSans-400.ttf, DMSans-500.ttf, DMSans-700.ttf",
+      "assets/fonts/OFL-Bricolage-Grotesque.txt and OFL-DM-Sans.txt",
+      "styles.css color, typography, radius, and theme tokens"
     ],
     "assetActions": [
       {
-        "asset": "images/logokelas-logo.jpg",
+        "asset": "images/logokelas-logo.jpg and images/logo-kelas-favicon.jpg",
         "action": "protect",
-        "reason": "Existing class logo identifies the site and appears in its header."
+        "reason": "These are the existing class identity marks and should remain recognizable."
       },
       {
-        "asset": "images/potoklas.jpeg and images/potoklas-480.jpg",
+        "asset": "images/potoklas*.jpeg, images/haribatik*.jpeg, and images/sumpah pemuda*.jpeg",
         "action": "preserve",
-        "reason": "Existing class photo anchors the homepage in the real class."
+        "reason": "These are supplied photographs of the class and its activities, including the recently added Sumpah Pemuda gallery set."
       },
       {
-        "asset": "images/potoklas2.jpeg through images/potoklas6.jpeg and images/haribatik1.jpeg through images/haribatik6.jpeg",
+        "asset": "images/thumbs/",
         "action": "preserve",
-        "reason": "Existing class and activity photographs support the gallery."
+        "reason": "Existing local thumbnails support the photo gallery."
       },
       {
-        "asset": "styles.css color and typography tokens",
+        "asset": "assets/fonts/BricolageGrotesque-*.ttf, assets/fonts/DMSans-*.ttf, and their OFL notices",
         "action": "preserve",
-        "reason": "The palette and font families are established project identity inputs."
+        "reason": "The established heading and body typefaces are present locally with license files."
+      },
+      {
+        "asset": "styles.css palette, typography, radius, and theme tokens",
+        "action": "preserve",
+        "reason": "The existing green, cream, sunflower, typography, and light/dark tokens define the class site's visual identity."
       }
     ],
     "lockedDecisions": [
-      "Keep the existing logo and class photographs.",
-      "Keep the green, cream, and sunflower palette.",
-      "Keep Bricolage Grotesque headings and DM Sans body text.",
-      "Retain the existing pages, navigation, and familiar controls."
+      "Keep the existing class logo and favicon.",
+      "Keep the supplied class and activity photographs; do not replace them with stock or illustrative substitutes.",
+      "Keep the established green, cream, and sunflower colors, Bricolage Grotesque headings, DM Sans body text, and light/dark theme support.",
+      "Apply one coherent visual system across the existing pages while preserving their content and functions."
     ],
     "assumptions": [
-      "Use the light theme as the primary direction and retain dark mode as an alternate.",
-      "Use references for spacing, composition, and image prominence while preserving the class identity."
+      "Use the light palette for most page content and reserve the existing dark palette for clear contrast, such as the footer or a single closing area.",
+      "Use the existing photo collection as the main visual material, with crops that keep students and activity context visible."
     ]
   },
   "creativeDirection": {
-    "summary": "A direct, photo-led class site with editorial spacing and the practical feel of a shared class noticeboard.",
+    "summary": "A clear, photo-led class site with the warmth of real school moments and the practical order of a shared class noticeboard. Use the existing identity consistently across every page.",
     "traits": [
       {
-        "quality": "Personal and specific",
-        "boundary": "not sentimental slogans or generic claims about growing together"
+        "quality": "Personal and grounded",
+        "boundary": "not sentimental slogans, stock-photo school scenes, or invented claims"
       },
       {
-        "quality": "Clear and practical",
-        "boundary": "not a dense dashboard or decorative box grid"
+        "quality": "Direct and useful",
+        "boundary": "not a dense dashboard or decorative grids around ordinary text"
       },
       {
-        "quality": "Warm and recognizable",
-        "boundary": "not a borrowed agency or luxury identity"
+        "quality": "Warm and confident",
+        "boundary": "not a borrowed agency, security, or luxury identity"
       }
     ],
-    "productiveTension": "Confident headings and real class photos sit alongside casual Indonesian copy and useful school information.",
+    "productiveTension": "Large, expressive class headings and candid group photographs sit alongside plain Indonesian copy and useful school information.",
     "signatureDevice": {
-      "description": "The existing sunflower-yellow underline beneath section headings.",
+      "description": "The existing short sunflower-yellow underline beneath section headings.",
       "status": "existing",
       "invariants": [
         "Keep it short and horizontal.",
-        "Use it beneath section or page headings that already have this treatment.",
-        "Do not repeat it inside cards or beside every label."
+        "Use it beneath headings where the existing treatment belongs.",
+        "Do not repeat it beside every label, card, or control."
       ]
     },
-    "restraint": "Use mostly flat cream and white surfaces. Keep green for actions and selected states, and sunflower yellow for heading accents. Avoid gradients and decorative color blocks.",
+    "restraint": "Let photographs, type scale, whitespace, and the established green accent create hierarchy. Use borders and cards only to group schedules, controls, or media units that benefit from them.",
     "avoid": [
-      "Repeated memory and togetherness slogans",
-      "Cards around ordinary paragraphs",
-      "Multiple competing accent colors",
-      "Heavy shadows and glass effects",
-      "Stock imagery presented as class moments"
+      "Replacing or redrawing the existing logo.",
+      "Repeating box treatments around paragraphs.",
+      "Adding decorative numbering, widespread uppercase micro-labels, or new icon motifs.",
+      "Using unrelated accent colors, gradients, heavy shadows, or glass effects.",
+      "Cropping faces or important parts of a group photograph."
     ]
   },
   "colorPalette": [
@@ -204,10 +214,10 @@
   "typefaces": [
     {
       "family": "Bricolage Grotesque",
-      "source": "Existing Google Fonts import in index.html and --font-display in styles.css.",
+      "source": "Existing local files assets/fonts/BricolageGrotesque-500.ttf, BricolageGrotesque-700.ttf, and BricolageGrotesque-800.ttf; license at assets/fonts/OFL-Bricolage-Grotesque.txt.",
       "roles": [
         "Headings",
-        "Class wordmark text when needed"
+        "Class wordmark text"
       ],
       "weights": [
         500,
@@ -217,12 +227,12 @@
     },
     {
       "family": "DM Sans",
-      "source": "Existing Google Fonts import in index.html and --font-body in styles.css.",
+      "source": "Existing local files assets/fonts/DMSans-400.ttf, assets/fonts/DMSans-500.ttf, and assets/fonts/DMSans-700.ttf; license at assets/fonts/OFL-DM-Sans.txt.",
       "roles": [
         "Body text",
         "Navigation",
         "Controls",
-        "Metadata"
+        "Captions"
       ],
       "weights": [
         400,
@@ -231,43 +241,42 @@
       ]
     }
   ],
-  "interfaceDirection": "Use a centered content width around 1120px, generous section spacing, and clear heading-to-content gaps. Pair concise hero copy with the existing class photo. Use text-led information blocks and photo-led gallery items. Cards group schedules, people, photos, or controls, not ordinary prose. Keep corners modest, surfaces mostly flat, shadows minimal, and borders limited to controls or grouped lists. Preserve familiar buttons and navigation with visible hover, focus, selected, expanded, and disabled states. Maintain clear heading hierarchy and stack image and text compositions on mobile.",
+  "interfaceDirection": "Carry the references' clear alignment, generous breathing room, oversized heading hierarchy, and strong photography through the existing site palette and fonts. Use a centered content width near 1120px, an 8px spacing rhythm, and generous section gaps around 64–112px. Keep surfaces mostly flat; use modest 10–16px corners for grouped media and controls, with pill shapes reserved for existing pill controls. Use thin borders selectively for tables, form controls, and grouped lists rather than as a page-wide grid. Keep the main canvas light and use dark surfaces in limited, purposeful areas. Give buttons, navigation, disclosures, and selected states clear color, focus, expanded, and pressed states; use green for primary actions and sunflower yellow for the existing heading accent or a clear selected state. Keep type large enough to preserve the reference hierarchy and natural line breaks. Use each page's content shape rather than forcing every section into equal cards.",
   "imageDirection": {
-    "summary": "Use supplied class and activity photographs as the main visual content, preserving natural crops and recognizable moments.",
+    "summary": "Use the supplied class and activity photographs as the site's meaningful visual content. Favor recognizable group scenes and candid school moments over decorative graphics.",
     "subjects": [
-      "Class group photographs",
-      "Existing class and school activities represented in the gallery"
+      "Class group photographs from images/potoklas*.jpeg",
+      "Existing activity photographs from images/haribatik*.jpeg",
+      "The eight supplied Sumpah Pemuda photographs from images/sumpah pemuda*.jpeg"
     ],
-    "treatment": "Use clear photographs with restrained corner rounding and minimal overlays. Keep captions factual and short. Crop responsively without obscuring faces.",
+    "treatment": "Use responsive, purposeful crops with enough image area to recognize the group and setting. Keep faces visible, preserve the full group where possible, and use existing thumbnails for gallery previews.",
     "avoid": [
-      "Stock photos presented as class moments",
-      "Synthetic portraits",
-      "Abstract graphics instead of available photographs",
-      "Heavy tinting, blur, or layered gradients over photos"
+      "Stock photographs presented as class activities.",
+      "Synthetic student portraits or invented event imagery.",
+      "Decorative diagrams, ornamental SVG illustrations, or generic image substitutes."
     ]
   },
   "motionDirection": {
-    "summary": "Use brief visible movement to introduce the hero and later photo groups while keeping controls and information immediately usable.",
+    "summary": "Use brief movement to introduce the existing page hierarchy and reveal photographs while keeping information and controls immediately available. Reduced-motion settings show the same final layout without movement.",
     "principles": [
-      "Purpose: establish homepage hierarchy on load; trigger: initial page render; affected relationship: headline enters before the class photo by 80ms; 500-650ms; gentle ease-out.",
-      "Purpose: connect an activity heading to its photographs; trigger: each gallery image group approaching the viewport; affected relationship: image reveals within its existing frame and captions follow by 80ms; 450-600ms; smooth ease-out.",
-      "Purpose: clarify direct interaction; trigger: pointer, keyboard focus, or activation on buttons, navigation, and disclosures; affected relationship: control surface and label respond together; 140-200ms; crisp ease-out."
+      "Purpose: establish the homepage hierarchy; trigger: initial page load; the heading enters first and the existing class photograph follows by 80ms, moving only within its frame; 500–650ms; gentle ease-out; show the final state immediately when reduced motion is requested.",
+      "Purpose: connect the gallery heading to its photographs; trigger: each still-offscreen photo group nearing the viewport; reveal each image within its existing frame and follow with its caption after 60–100ms; 450–600ms; smooth ease-out; run once and leave visited content visible; show content immediately for reduced motion.",
+      "Purpose: make dense practical information easy to scan; trigger: an offscreen schedule or structure group nearing the viewport; introduce its rows or names in a short sequence with 60–80ms staggering and no more than 240ms total delay; 450–600ms; steady ease-out; run once and keep visible; reduced motion skips the sequence.",
+      "Purpose: confirm direct control feedback; trigger: hover, focus, press, or disclosure activation on buttons, navigation, and disclosures; change the control surface, label, or disclosure indicator together without moving surrounding content; 140–200ms; crisp ease-out; preserve equivalent focus and expanded states with reduced motion."
     ],
     "avoid": [
-      "Transitioning every property",
-      "Scale-from-zero entrances",
-      "Hover-only information",
-      "Hiding content when scripting fails or reduced motion is enabled",
-      "Scroll-jacking or replaying reveal animations"
+      "Using the same reveal choreography for every section.",
+      "Resetting reveals when scrolling back, resizing, or rerendering.",
+      "Hiding content when scripting fails or reduced motion is enabled.",
+      "Scroll-jacking, perpetual movement, scale-from-zero entrances, hover-only information, and transition: all."
     ]
   },
   "voice": {
-    "summary": "Use short, natural Indonesian sentences. Say what the page contains and how classmates can use it. Keep casual wording where it fits and make only claims supported by the site.",
+    "summary": "Use short, natural Indonesian copy that tells students, teachers, families, and visitors what information is here and how to find it. Keep wording specific to verified class facts.",
     "avoid": [
-      "Overly poetic language about memories and journeys",
-      "Promotional phrases such as 'ruang digital' or 'informasi terpercaya'",
-      "Repeating the same description across pages and footer",
-      "Invented routines, achievements, or class traditions"
+      "Poetic slogans repeated across pages.",
+      "Promotional claims, invented achievements, or unsupported school facts.",
+      "Internal notes, filler copy, or the same description repeated in every section."
     ]
   }
 }

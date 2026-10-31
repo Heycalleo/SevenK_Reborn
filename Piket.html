@@ -16,12 +16,12 @@
   <link rel="icon" href="images/logo-kelas-favicon.jpg" type="image/jpeg" />
   <link rel="preload" as="image" href="images/logokelas-logo.jpg" fetchpriority="high" />
 
-  <link rel="stylesheet" href="styles.css?v=20261002-olahraga" />
+  <link rel="stylesheet" href="styles.css?v=20261031-unified-shell" />
 
 
 
 </head>
-<body>
+<body class="shared-page piket-page">
   <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
   <header class="site-header">
     <div class="container header-inner">
@@ -29,7 +29,7 @@
         <img class="brand-logo" src="images/logokelas-logo.jpg" alt="Logo Kelas 7K" width="160" height="160" />
         <div class="brand-copy">
           <p class="brand-title">Class Seven K</p>
-          <p>Jadwal piket, giliran kebersihan kelas.</p>
+          <p>SMP Negeri 3 Luwuk</p>
         </div>
       </a>
       <button class="theme-toggle" id="themeToggle" type="button" role="switch" aria-label="Ganti mode terang/gelap" aria-checked="false">
@@ -41,11 +41,14 @@
       <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="siteNav"><svg viewBox="0 0 256 256" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z"/></svg></button>
       <div class="nav-pill">
         <nav class="site-nav" id="siteNav" aria-label="Navigasi utama">
-          <a href="index.html">Beranda</a>
+          <a href="index.html#home">Beranda</a>
+          <a href="index.html#tentang">Tentang</a>
           <a href="structure.html">Struktur</a>
           <a href="schedule.html">Jadwal</a>
-          <a href="Piket.html">Piket</a>
-          <a href="index.html#gallery">Galeri</a>
+          <a href="Piket.html" aria-current="page">Piket</a>
+          <a href="index.html#galeri">Galeri</a>
+          <a href="index.html#buku-tamu">Buku Tamu</a>
+          <a href="index.html#kontak">Kontak</a>
           <a href="sosmed.html">Sosmed</a>
         </nav>
       </div>
@@ -53,7 +56,7 @@
 </header>
 
   <main id="main-content">
-    <section class="section">
+    <section class="section shared-page-section">
       <div class="container">
         <p class="eyebrow">Kebersihan kelas</p>
         <h1 class="page-title">Jadwal Piket</h1>
@@ -147,8 +150,8 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p class="footer-class">Seven K</p>
-      <p class="footer-message">Kelas 7K SMP Negeri 3 Luwuk</p>
+      <div class="footer-brand"><img src="images/logokelas-logo.jpg" alt="" width="160" height="160" /><p class="footer-class">KELAS 7K</p></div>
+      <p class="footer-message">SMP Negeri 3 Luwuk</p>
       <p class="footer-copy">Made with love by Seven K · <span data-current-year></span></p>
     </div>
   </footer>
