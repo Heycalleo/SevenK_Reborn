@@ -27,6 +27,26 @@
       "@context": "https://schema.org",
       "@graph": [
         {
+          "@type": "WebPage",
+          "@id": "index.html#webpage",
+          "name": "Class Seven K | Kelas 7K SMP Negeri 3 Luwuk",
+          "url": "index.html",
+          "description": "Informasi kelas 7K mencakup jumlah siswa, struktur, jadwal pelajaran, jadwal piket, foto kegiatan, buku tamu, dan informasi sekolah.",
+          "inLanguage": "id-ID",
+          "isPartOf": { "@id": "index.html#website" },
+          "about": { "@type": "Thing", "name": "Kelas 7K SMP Negeri 3 Luwuk" },
+          "hasPart": {
+            "@type": "ItemList",
+            "name": "Halaman informasi kelas 7K",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Struktur kelas", "url": "structure.html" },
+              { "@type": "ListItem", "position": 2, "name": "Jadwal pelajaran", "url": "schedule.html" },
+              { "@type": "ListItem", "position": 3, "name": "Jadwal piket", "url": "Piket.html" },
+              { "@type": "ListItem", "position": 4, "name": "Akun media sosial", "url": "sosmed.html" }
+            ]
+          }
+        },
+        {
           "@type": "WebSite",
           "@id": "index.html#website",
           "name": "Class Seven K",
