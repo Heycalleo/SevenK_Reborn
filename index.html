@@ -96,8 +96,8 @@
   <link rel="preload" as="image" href="images/logokelas-logo.jpg" fetchpriority="high" />
   <link rel="preload" as="font" href="assets/fonts/BricolageGrotesque-800.ttf" type="font/ttf" crossorigin />
   <link rel="preload" as="font" href="assets/fonts/DMSans-400.ttf" type="font/ttf" crossorigin />
-  <link rel="preload" as="image" href="images/potoklas.jpeg" fetchpriority="high" />
-  <link rel="stylesheet" href="styles.css?v=20261031-unified-shell" />
+  <link rel="preload" as="image" imagesrcset="images/potoklas-320.jpg 320w, images/potoklas-480.jpg 480w" imagesizes="(max-width: 760px) 76vw, (max-width: 900px) 24vw, 16vw" fetchpriority="high" />
+  <link rel="stylesheet" href="styles.css?v=20261128-exam-announcement" />
 </head>
 <body class="home-page">
   <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
@@ -136,9 +136,17 @@
   <main id="main-content">
     <section class="hero reference-hero" id="home">
       <div class="reference-hero-content">
+        <aside class="exam-announcement" id="examAnnouncement" aria-label="Pengumuman ujian">
+          <div class="exam-announcement-copy">
+            <p class="exam-announcement-title">Ujian mulai Senin, 30 November</p>
+            <p>Yuk, mulai belajar untuk asesmen semester ganjil.</p>
+          </div>
+          <a class="exam-announcement-link" href="schedule.html#jadwal-ujian">Lihat jadwal ujian</a>
+          <button class="exam-announcement-close" id="dismissExamAnnouncement" type="button" aria-label="Tutup pengumuman"><span aria-hidden="true">×</span></button>
+        </aside>
         <h1 class="hero-wordmark">KELAS 7K</h1>
         <figure class="hero-figure" data-reveal="slide">
-          <img src="images/potoklas.jpeg" srcset="images/potoklas-480.jpg 480w, images/potoklas.jpeg 720w" sizes="(max-width: 760px) 100vw, 16vw" alt="Foto bersama kelas 7K SMP Negeri 3 Luwuk" width="720" height="1280" fetchpriority="high" decoding="async" />
+          <img src="images/potoklas-480.jpg" srcset="images/potoklas-320.jpg 320w, images/potoklas-480.jpg 480w" sizes="(max-width: 760px) 76vw, (max-width: 900px) 24vw, 16vw" alt="Foto bersama kelas 7K SMP Negeri 3 Luwuk" width="720" height="1280" fetchpriority="high" decoding="async" />
         </figure>
         <div class="hero-details">
           <p class="hero-lede">SMP Negeri 3 Luwuk. Jadwal, pengurus, piket, dan foto kegiatan kelas 7K.</p>
@@ -316,21 +324,21 @@
       <div class="footer-brand"><img src="images/logokelas-logo.jpg" alt="" width="160" height="160" /><p class="footer-class">KELAS 7K</p></div>
       <p class="footer-message">SMP Negeri 3 Luwuk</p>
       <div class="contact-list footer-contact">
-        <p><strong>Instagram:</strong> <a href="https://www.instagram.com/classsevenk__spentil7k/" target="_blank" rel="noopener noreferrer">@classsevenk__spentil7k</a></p>
-        <p><strong>TikTok:</strong> <a href="https://www.tiktok.com/@classy.mem0ries" target="_blank" rel="noopener noreferrer">@classy.mem0ries</a></p>
+        <p><strong>Instagram:</strong> <a href="https://www.instagram.com/smpn_3_luwuk/" target="_blank" rel="noopener noreferrer">@smpn_3_luwuk</a></p>
+        <p><strong>TikTok:</strong> <a href="https://www.tiktok.com/@spentilluwuk" target="_blank" rel="noopener noreferrer">@spentilluwuk</a></p>
         <p><strong>Telepon sekolah:</strong> <a href="tel:+6246121276">(0461) 21276</a></p>
         <p><strong>Alamat:</strong> Jl. Ki Hajar Dewantoro No.10, Karaton, Luwuk, Kabupaten Banggai, Sulawesi Tengah 94711</p>
       </div>
       <div class="footer-links">
-        <a href="https://www.instagram.com/classsevenk__spentil7k?igsh=NW9mcGVpam41eGx2" target="_blank" rel="noopener noreferrer">Instagram 7K</a>
-        <a href="https://www.instagram.com/smpn_3_luwuk/" target="_blank" rel="noopener noreferrer">SMPN 3 Luwuk</a>
+        <a href="https://www.instagram.com/smpn_3_luwuk/" target="_blank" rel="noopener noreferrer">smpn_3_luwuk</a>
+        <a href="https://www.tiktok.com/@spentilluwuk" target="_blank" rel="noopener noreferrer">@spentilluwuk</a>
       </div>
       <p class="footer-copy">#lovespentil <svg viewBox="0 0 256 256" width="12" height="12" fill="currentColor" aria-hidden="true" style="vertical-align:-1px;color:var(--primary)"><path d="M178,32c-20.65,0-38.73,8.88-50,23.89C116.73,40.88,98.65,32,78,32A62.07,62.07,0,0,0,16,94c0,70,103.79,126.66,108.21,129a8,8,0,0,0,7.58,0C136.21,220.66,240,164,240,94A62.07,62.07,0,0,0,178,32Z"/></svg></p>
       <p class="footer-copy">Made with love by Seven K · <span data-current-year></span></p>
     </div>
   </footer>
 
-  <script src="script.js?v=20261029-gallery-visible" defer></script>
+  <script src="script.js?v=20261128-exam-announcement" defer></script>
   <script type="module" src="comments.js"></script>
 </body>
 </html>

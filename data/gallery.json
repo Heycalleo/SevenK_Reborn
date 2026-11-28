@@ -1,5 +1,75 @@
 [
   {
+    "src": "images/guru1.jpeg",
+    "thumb": "images/thumbs/guru1.jpg",
+    "tags": [
+      "hari guru"
+    ],
+    "alt": "Guru kelas 7K",
+    "wide": true
+  },
+  {
+    "src": "images/guru2.jpeg",
+    "thumb": "images/thumbs/guru2.jpg",
+    "tags": [
+      "hari guru"
+    ],
+    "alt": "Guru kelas 7K"
+  },
+  {
+    "src": "images/guru3.jpeg",
+    "thumb": "images/thumbs/guru3.jpg",
+    "tags": [
+      "hari guru"
+    ],
+    "alt": "Guru kelas 7K",
+    "wide": true
+  },
+  {
+    "src": "images/guru4.jpeg",
+    "thumb": "images/thumbs/guru4.jpg",
+    "tags": [
+      "hari guru"
+    ],
+    "alt": "Guru kelas 7K"
+  },
+  {
+    "src": "images/guru5.jpeg",
+    "thumb": "images/thumbs/guru5.jpg",
+    "tags": [
+      "hari guru"
+    ],
+    "alt": "Guru kelas 7K",
+    "wide": true
+  },
+  {
+    "src": "images/guru6.jpeg",
+    "thumb": "images/thumbs/guru6.jpg",
+    "tags": [
+      "hari guru"
+    ],
+    "alt": "Guru kelas 7K",
+    "wide": true
+  },
+  {
+    "src": "images/guru7.jpeg",
+    "thumb": "images/thumbs/guru7.jpg",
+    "tags": [
+      "hari guru"
+    ],
+    "alt": "Guru kelas 7K",
+    "wide": true
+  },
+  {
+    "src": "images/guru8.jpeg",
+    "thumb": "images/thumbs/guru8.jpg",
+    "tags": [
+      "hari guru"
+    ],
+    "alt": "Guru kelas 7K",
+    "wide": true
+  },
+  {
     "src": "images/potoklas.jpeg",
     "thumb": "images/thumbs/potoklas.jpg",
     "tags": [
@@ -102,6 +172,15 @@
     "wide": true
   },
   {
+    "src": "images/sumpah pemuda 2.jpeg",
+    "thumb": "images/thumbs/sumpah-pemuda2.jpg",
+    "tags": [
+      "sumpah pemuda"
+    ],
+    "alt": "Kegiatan kelas 7K pada peringatan Sumpah Pemuda",
+    "wide": true
+  },
+  {
     "src": "images/sumpah pemuda.jpeg",
     "thumb": "images/thumbs/sumpah-pemuda.jpg",
     "tags": [
@@ -113,15 +192,6 @@
   {
     "src": "images/sumpah pemuda1.jpeg",
     "thumb": "images/thumbs/sumpah-pemuda1.jpg",
-    "tags": [
-      "sumpah pemuda"
-    ],
-    "alt": "Kegiatan kelas 7K pada peringatan Sumpah Pemuda",
-    "wide": true
-  },
-  {
-    "src": "images/sumpah pemuda 2.jpeg",
-    "thumb": "images/thumbs/sumpah-pemuda2.jpg",
     "tags": [
       "sumpah pemuda"
     ],

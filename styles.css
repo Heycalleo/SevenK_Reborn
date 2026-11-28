@@ -2033,6 +2033,78 @@ body.dark .comment-delete {
   animation: hero-photo-enter 600ms cubic-bezier(0.23, 1, 0.32, 1) 80ms both;
 }
 .home-page .hero-figure img { width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; object-position: center 28%; }
+.exam-announcement {
+  position: absolute;
+  z-index: 4;
+  isolation: isolate;
+  top: 0.75rem;
+  left: 50%;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 0.85rem;
+  width: min(90%, 760px);
+  padding: 0.7rem 0.75rem 0.7rem 1rem;
+  border: 1px solid var(--sunflower);
+  border-radius: var(--r-card);
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 0 0 1px rgba(240, 193, 28, 0.18), var(--shadow-sm);
+  transform: translateX(-50%);
+}
+.exam-announcement[hidden] { display: none; }
+.exam-announcement::before {
+  position: absolute;
+  z-index: -1;
+  inset: -5px;
+  border-radius: inherit;
+  background: linear-gradient(110deg, var(--sunflower), var(--primary));
+  content: "";
+  filter: blur(16px);
+  opacity: 0.28;
+  pointer-events: none;
+  animation: exam-announcement-glow 2.8s ease-in-out infinite alternate;
+}
+.exam-announcement-copy p { margin: 0; }
+.exam-announcement-title { font-weight: 700; }
+.exam-announcement-copy p + p { margin-top: 0.12rem; color: var(--ink-muted); font-size: 0.88rem; }
+.exam-announcement-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.55rem 0.9rem;
+  border-radius: var(--r-pill);
+  background: var(--primary);
+  color: var(--on-primary);
+  box-shadow: 0 0 0 3px rgba(240, 193, 28, 0.18), 0 0 16px rgba(240, 193, 28, 0.32);
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.exam-announcement-link:hover,
+.exam-announcement-link:focus-visible { background: var(--primary-deep); color: var(--on-primary); }
+.exam-announcement-close {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--surface-soft);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+}
+@keyframes exam-announcement-glow {
+  from { opacity: 0.18; }
+  to { opacity: 0.5; }
+}
 .hero-details {
   position: absolute;
   top: calc(51% + clamp(5.5rem, 8vw, 8rem));
@@ -2215,6 +2287,7 @@ body.dark .comment-delete {
   .home-page .footer-links { justify-content: flex-start; }
 }
 @media (prefers-reduced-motion: reduce) {
+  .exam-announcement::before { animation: none; opacity: 0.28; }
   .hero-wordmark, .home-page .hero-figure, .hero-details { animation: none; }
 }
 body.dark.home-page .site-footer,
@@ -2257,6 +2330,40 @@ body.dark.home-page .footer-class { color: #eef0dc; }
 .shared-page .schedule-card:hover { padding: 1.35rem 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: transparent; box-shadow: none; transform: none; }
 .shared-page .schedule-day { border: 0; border-radius: 0; background: transparent; }
 .shared-page .schedule-note { margin-top: 1.5rem; color: var(--ink-muted); }
+.exam-section { scroll-margin-top: 5.5rem; }
+.exam-section-label { margin: 0 0 0.6rem; color: var(--primary); font-size: 0.88rem; font-weight: 700; }
+.exam-schedule-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 2rem;
+  max-width: 1100px;
+  margin-top: 2rem;
+  border-top: 1px solid var(--line-strong);
+}
+.exam-day { min-width: 0; padding: 1.15rem 0; border-bottom: 1px solid var(--line); }
+.exam-day h2 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.75rem;
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 2.4vw, 1.65rem);
+}
+.exam-day h2 time { color: var(--ink-muted); font-family: var(--font-body); font-size: 0.85rem; font-weight: 500; }
+.exam-paper-list { margin: 0.65rem 0 0; padding: 0; list-style: none; }
+.exam-paper-list li {
+  display: grid;
+  grid-template-columns: 6.25rem minmax(0, 1fr);
+  gap: 0.7rem;
+  align-items: start;
+  padding: 0.55rem 0;
+  border-top: 1px solid var(--line);
+  color: var(--ink);
+}
+.exam-paper-list li:first-child { border-top: 0; }
+.exam-time { color: var(--primary); font-variant-numeric: tabular-nums; font-weight: 700; white-space: nowrap; }
 .shared-page .official-social-card,
 .shared-page .official-social-card:hover { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; margin-top: 1.25rem; padding: 1.5rem 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: transparent; box-shadow: none; transform: none; }
 .shared-page .official-social-card h4 { margin: .3rem 0; font-family: var(--font-display); font-size: clamp(1.5rem, 3vw, 2.4rem); }
@@ -2287,12 +2394,27 @@ body.dark.shared-page .footer-class { color: #eef0dc; }
   .shared-page .nav-pill .site-nav a:focus-visible { background: #394524; color: #f0c11c; }
 }
 @media (max-width: 760px) {
+  .exam-announcement {
+    top: 0.6rem;
+    grid-template-columns: minmax(0, 1fr) 44px;
+    gap: 0.35rem 0.55rem;
+    width: min(92%, 760px);
+    padding: 0.7rem;
+  }
+  .exam-announcement-copy { grid-column: 1; grid-row: 1; }
+  .exam-announcement-link { grid-column: 1; grid-row: 2; justify-self: start; }
+  .exam-announcement-close { grid-column: 2; grid-row: 1; }
   .shared-page .section,
   .shared-page .section-blue { padding-block: 3rem; }
+  @media (max-width: 380px) {
+    .exam-announcement { top: 0.45rem; padding: 0.55rem 0.65rem; }
+    .exam-announcement-copy p + p { display: none; }
+  }
   .shared-page .page-title { max-width: 12ch; font-size: clamp(2.4rem, 11vw, 3.4rem); line-height: 1; }
   .shared-page .section-intro { font-size: 1rem; }
   .shared-page .structure-grid,
   .shared-page .schedule-grid { grid-template-columns: 1fr; }
+  .exam-schedule-grid { grid-template-columns: 1fr; }
   .shared-page .schedule-grid,
   .shared-page .page-title + .highlight-card { margin-top: 1.75rem; }
   .shared-page .official-social-card { align-items: flex-start; flex-direction: column; }

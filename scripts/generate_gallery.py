@@ -10,11 +10,26 @@ ROOT = os.path.normpath(os.path.join(HERE, ".."))
 IMAGES_DIR = os.path.join(ROOT, "images")
 THUMBS_DIR = os.path.join(IMAGES_DIR, "thumbs")
 OUT_FILE = os.path.join(ROOT, "data", "gallery.json")
+WIDE_OVERRIDES = {
+    "guru1": True,
+    "guru3": True,
+    "guru5": True,
+    "guru6": True,
+    "guru7": True,
+    "guru8": True,
+    "sumpah pemuda7": False,
+}
 
 # (pola nama, tags, alt, wide) - urutan di sini menentukan urutan tampil di galeri.
 # Pola pakai regex, bukan awalan saja, supaya varian srcset seperti
 # "potoklas-480.jpg" tidak ikut terbaca sebagai foto galeri.
 GROUPS = [
+    (
+        re.compile(r"^guru\d*\.(?:jpg|jpeg|png|webp)$", re.IGNORECASE),
+        ["hari guru"],
+        "Guru kelas 7K",
+        False,
+    ),
     (
         re.compile(r"^potoklas\d*\.(?:jpg|jpeg|png|webp)$", re.IGNORECASE),
         ["olahraga"],
@@ -25,6 +40,12 @@ GROUPS = [
         re.compile(r"^haribatik\d*\.(?:jpg|jpeg|png|webp)$", re.IGNORECASE),
         ["hari batik"],
         "Foto bersama kelas 7K memakai batik pada Hari Batik Nasional",
+        True,
+    ),
+    (
+        re.compile(r"^sumpah pemuda.*\.(?:jpg|jpeg|png|webp)$", re.IGNORECASE),
+        ["sumpah pemuda"],
+        "Kegiatan kelas 7K pada peringatan Sumpah Pemuda",
         True,
     ),
 ]
@@ -49,6 +70,9 @@ def load_existing_alts() -> dict:
 
 def image_entry(filename: str, tags: list, default_alt: str, wide: bool, alts: dict) -> dict:
     stem = os.path.splitext(filename)[0]
+    wide = WIDE_OVERRIDES.get(stem.lower(), wide)
+    if stem.startswith("sumpah pemuda"):
+        stem = f"sumpah-pemuda{stem[len('sumpah pemuda'):].replace(' ', '')}"
     thumbnail_filename = f"{stem}.jpg"
     thumbnail = (
         f"images/thumbs/{thumbnail_filename}"
