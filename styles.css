@@ -1734,12 +1734,12 @@ body.dark .comment-status[data-tone='error'] {
   .nav-pill .site-nav a {
     display: flex;
     align-items: center;
-    min-height: 46px;
-    padding: 0.7rem 0.85rem;
+    min-height: 48px;
+    padding: 0.7rem 0.8rem;
     border: 1px solid var(--line);
     border-radius: var(--r-small);
     background: var(--surface-soft);
-    font-size: 0.85rem;
+    font-size: 0.92rem;
   }
 
   .section,
@@ -1993,8 +1993,8 @@ body.dark .comment-delete {
 .home-page .menu-toggle { color: #fbf9ec; background: #2a321a; border-color: #72785f; }
 
 .reference-hero {
-  min-height: min(980px, 100svh);
-  height: max(720px, 100svh);
+  min-height: 620px;
+  height: clamp(620px, 88svh, 860px);
   padding: 4.25rem 0 0;
   overflow: hidden;
   background: var(--surface);
@@ -2009,7 +2009,7 @@ body.dark .comment-delete {
   width: 90%;
   margin: 0;
   color: var(--ink);
-  font-size: clamp(7rem, 17vw, 17rem);
+  font-size: clamp(5rem, 11vw, 11rem);
   font-weight: 800;
   letter-spacing: -0.095em;
   line-height: 0.85;
@@ -2023,8 +2023,8 @@ body.dark .comment-delete {
   z-index: 2;
   top: 35%;
   left: 8.5%;
-  width: clamp(160px, 16vw, 245px);
-  height: min(31vh, 330px);
+  width: clamp(180px, 18vw, 280px);
+  height: min(34vh, 350px);
   margin: 0;
   overflow: hidden;
   border: 0;
@@ -2035,7 +2035,7 @@ body.dark .comment-delete {
 .home-page .hero-figure img { width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; object-position: center 28%; }
 .hero-details {
   position: absolute;
-  top: calc(51% + clamp(5.5rem, 8vw, 8rem));
+  top: calc(51% + clamp(4.5rem, 6.5vw, 6.5rem));
   left: 50%;
   width: min(34rem, 86%);
   text-align: center;
@@ -2043,7 +2043,7 @@ body.dark .comment-delete {
   animation: hero-details-enter 500ms cubic-bezier(0.23, 1, 0.32, 1) 180ms both;
 }
 .hero-school { margin: 0; font-size: 1.05rem; font-weight: 700; }
-.hero-lede { max-width: none; margin: 0.25rem 0 0; font-size: 1rem; }
+.hero-lede { max-width: 42ch; margin: 0.25rem auto 0; font-size: clamp(1.1rem, 1.4vw, 1.25rem); }
 .hero-buttons { justify-content: center; margin-top: 1rem; }
 .home-page .button { min-height: 48px; }
 .home-page .button:active { transform: translateY(1px); }
@@ -2154,10 +2154,11 @@ body.dark .comment-delete {
   .home-page .nav-pill .site-nav { background: #1e2413; border-color: #404439; }
   .home-page .nav-pill .site-nav a { background: #2a321a; color: #fbf9ec; }
   .home-page .nav-pill .site-nav a:hover, .home-page .nav-pill .site-nav a:focus-visible { background: #394524; color: #f0c11c; }
-  .reference-hero { min-height: 800px; height: 100svh; }
-  .hero-wordmark { width: 92%; font-size: clamp(5.3rem, 17.3vw, 10rem); }
-  .home-page .hero-figure { width: 24vw; height: 28vh; left: 4%; top: 36%; }
-  .hero-details { top: calc(51% + 7rem); }
+  .home-page .nav-pill .site-nav.open { max-height: min(29rem, calc(100svh - 6rem)); overflow-y: auto; }
+  .reference-hero { min-height: 620px; height: clamp(620px, 88svh, 820px); }
+  .hero-wordmark { width: 92%; font-size: clamp(4.6rem, 12.5vw, 7.5rem); }
+  .home-page .hero-figure { width: 28vw; height: 32vh; left: 4%; top: 36%; }
+  .hero-details { top: calc(51% + 6rem); }
   .about-layout { min-height: 610px; }
   .gallery-section .gallery-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .social-roster { grid-template-columns: repeat(2,minmax(0,1fr)); }
@@ -2165,20 +2166,20 @@ body.dark .comment-delete {
 @media (max-width: 760px) {
   .home-page .header-inner { min-height: 4rem; }
   .home-page .theme-toggle { width: 44px; height: 44px; }
-  .reference-hero { min-height: max(700px, 100svh); height: max(700px, 100svh); padding-top: 4rem; }
-  .hero-wordmark { top: 27%; width: 94%; font-size: clamp(4rem, 20vw, 9rem); letter-spacing: -0.09em; }
+  .reference-hero { min-height: 0; height: max(750px, 88svh); padding-top: 4rem; }
+  .hero-wordmark { top: 27%; width: 94%; font-size: clamp(3.2rem, 14vw, 6.25rem); letter-spacing: -0.09em; }
   .home-page .hero-figure {
     display: block;
-    top: 38%;
+    top: 34%;
     left: 0;
     right: 0;
     margin-inline: auto;
-    width: min(76vw, 320px);
-    height: clamp(170px, 48vw, 220px);
+    width: min(84vw, 360px);
+    height: clamp(170px, 44vw, 230px);
     border-radius: 12px;
   }
   .home-page .hero-figure img { object-position: center 65%; }
-  .hero-details { top: 62%; width: 88%; }
+  .hero-details { top: 65%; width: 88%; }
   .hero-details .hero-buttons { flex-direction: column; align-items: center; }
   .hero-details .button { width: min(100%, 18rem); }
   .about-section { min-height: 0; }
