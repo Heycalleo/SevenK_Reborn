@@ -551,35 +551,6 @@ function setupPiketSchedule() {
   });
 }
 
-function setupExamAnnouncement() {
-  const announcement = document.getElementById('examAnnouncement');
-  const dismissButton = document.getElementById('dismissExamAnnouncement');
-  if (!announcement || !dismissButton) return;
-
-  const storageKey = 'sevenk-exam-announcement-2026-11-30';
-  const expiresAt = Date.parse('2026-12-05T00:00:00+08:00');
-  let dismissed = false;
-  try {
-    dismissed = localStorage.getItem(storageKey) === 'true';
-  } catch (error) {
-    console.warn('Announcement dismissal could not be read:', error);
-  }
-
-  if (dismissed || Date.now() >= expiresAt) {
-    announcement.hidden = true;
-    return;
-  }
-
-  dismissButton.addEventListener('click', () => {
-    announcement.hidden = true;
-    try {
-      localStorage.setItem(storageKey, 'true');
-    } catch (error) {
-      console.warn('Announcement dismissal could not be saved:', error);
-    }
-  });
-}
-
 // Dark Mode
 const themeToggle = document.getElementById('themeToggle');
 const STORAGE_KEY = 'sevenk-theme';
@@ -657,7 +628,6 @@ document.addEventListener('DOMContentLoaded', () => {
   animateStats();
   setupGalleryLoading();
   setupPiketSchedule();
-  setupExamAnnouncement();
 
   const galleryToggle = document.getElementById('galleryToggle');
   const galleryGrid = document.getElementById('galleryGrid');
